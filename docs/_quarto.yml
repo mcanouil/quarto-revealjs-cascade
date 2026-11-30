@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-revealjs-cascade
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-cascade social card: the extension name and the \"extension\" badge over the line \"Write headings once, repeat them automatically across slides\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-cascade: the name over the line 'Repeat the heading chain on each new slide created with a horizontal rule.', with the type filter under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-cascade social card: the extension name and the \"extension\" badge over the line \"Write headings once, repeat them automatically across slides\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-cascade: the name over the line 'Repeat the heading chain on each new slide created with a horizontal rule.', with the type filter under a thin line."
   # The Quarto project root is docs/, so without this the "Edit this page" links
   # point at the repository root and 404.
   repo-subdir: docs
