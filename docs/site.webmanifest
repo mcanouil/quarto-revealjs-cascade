@@ -1,0 +1,21 @@
+{
+  "name": "Revealjs Cascade",
+  "description": "A Quarto filter that repeats the heading chain on every continuation slide in a RevealJS presentation.",
+  "lang": "en-GB",
+  "icons": [
+    {
+      "src": "/quarto-revealjs-cascade/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/quarto-revealjs-cascade/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#101216",
+  "background_color": "#101216",
+  "display": "standalone",
+  "start_url": "/quarto-revealjs-cascade/"
+}
