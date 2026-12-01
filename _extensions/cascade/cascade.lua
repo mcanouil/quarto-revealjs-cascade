@@ -153,7 +153,7 @@ end
 
 --- Parse a per-heading `cascade-depth` attribute as a non-negative integer.
 --- Returns `nil` when the attribute is absent or the schema check rejected it,
---- which reports the value once.
+--- which reports its type once.
 --- @param header pandoc.Header The heading.
 --- @return integer|nil The parsed depth, or `nil` to fall back to the
 ---   document-level setting.

@@ -126,7 +126,7 @@ Two kinds of div are left alone, because reopening them would break them:
 The filter reports four things, and none of them stops the render:
 
 - a cloned chain that skips a heading level, a `##` followed by a `####` with no `###` between, which usually points at an accidental gap in the source;
-- a `depth` or a `cascade-depth` that is not a whole number of zero or more. The attribute falls back to the document setting, and the option to repeating the whole chain;
+- a `depth` that is not a whole number of zero or more. The option falls back to repeating the whole chain;
 - a `shift` that is not a whole number, which is ignored in favour of `0`;
 - a `shift` that moves the slide level outside the range 1 to 6, which would leave every chain empty and repeat nothing, and is ignored in favour of `0`.
 
@@ -136,8 +136,10 @@ A value there of a type the schema does not accept is reported as an error, and 
 A `cascade-depth` the schema does not accept is reported as a warning, since the attribute only ever overrides the document setting and the filter falls back to it.
 
 One mistake can therefore produce two messages.
-A `depth`, a `shift`, or a `cascade-depth` the schema rejects is named by the schema check, and then by the filter, which says what it does instead.
-A `keep-hrule` the schema rejects is named by the schema check alone, since the filter reads every value other than `false` as `true` and has nothing to add.
+A `depth` or a `shift` the schema rejects is named by the schema check, and then by the filter, which says what it does instead.
+A `cascade-depth` or a `keep-hrule` the schema rejects is named by the schema check alone.
+For `cascade-depth` the heading falls back to the document setting.
+For `keep-hrule`, the filter reads every value other than `false` as `true`, so it has nothing to add.
 
 The [Examples](examples.qmd) page shows the source behind each of these messages, and what the render log says.
 
