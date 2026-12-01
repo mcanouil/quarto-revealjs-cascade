@@ -6,24 +6,45 @@ authors:
   - name: "Mickaël CANOUIL, _Ph.D._"
     orcid: "0000-0002-3396-4549"
     url: "https://mickael.canouil.fr"
+page-layout: full
+title-block-style: none
+toc: false
+anchor-sections: false
 ---
 
-A section of a talk rarely fits on one slide, and the moment it spills over, the headings have to be typed again on the next one.
-Rename the section later and every copy has to be found.
+::: {.atelier-landing}
 
-`cascade` repeats them instead.
-Write `---` to start a new slide and the heading chain from the slide before it is carried across, so the source holds each heading once.
+::: {.atelier-hero .centred}
 
-## Installation
+::: {.atelier-hero-text}
 
-```bash
+[Quarto filter]{.atelier-eyebrow}
+
+# RevealJS Cascade
+
+[Write each heading once, on every slide it belongs to.]{.atelier-lead}
+
+::: {.atelier-actions}
+
+[Get started](#quick-start){.btn .btn-primary .btn-lg}
+[See the examples](examples.qmd){.btn .btn-outline-primary .btn-lg}
+
+:::
+
+::: {.panel-tabset}
+
+## Terminal
+
+```{.bash filename="Terminal"}
 quarto add {{< var extension.reference >}}
 ```
 
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
-Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
+## Quarto Wizard
+
+Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wizard):
 
 ::: {.btn-group role="group" aria-label="Quarto Wizard installer options"}
 
@@ -32,6 +53,20 @@ Or install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto
 [VSCodium](vscodium://mcanouil.quarto-wizard/install?repo={{< var extension.wizard-reference >}}){.btn .btn-outline-primary title="Install {{< var extension.reference >}} in VSCodium using the Quarto Wizard extension."}
 
 :::
+
+:::
+
+:::
+
+:::
+
+:::
+
+A section of a talk rarely fits on one slide, and the moment it spills over, the headings have to be typed again on the next one.
+Rename the section later and every copy has to be found.
+
+`cascade` repeats them instead.
+Write `---` to start a new slide and the heading chain from the slide before it is carried across, so the source holds each heading once.
 
 ## Quick start
 
