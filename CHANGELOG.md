@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2.1.4 (2026-12-01)
+
 - fix: Report a wrongly typed `cascade-depth` on a heading once, instead of twice.
 - build: Update the vendored Lua modules to 2.15.0 and the schema module to 2.5.0.
 
