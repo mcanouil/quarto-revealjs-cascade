@@ -11,3 +11,8 @@ example_files/
 example.html
 /.quarto/
 **/*.quarto_ipynb
+tests/_extensions
+tests/_enabled-fixture_files
+tests/_enabled-fixture.html
+tests/_disabled-fixture_files
+tests/_disabled-fixture.html

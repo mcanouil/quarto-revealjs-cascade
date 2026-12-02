@@ -1,0 +1,17 @@
+---
+title: "Disabled"
+format: revealjs
+filters:
+  - cascade
+extensions:
+  cascade:
+    enabled: false
+---
+
+## Repeated Title
+
+First slide.
+
+---
+
+Second slide.

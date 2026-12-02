@@ -16,6 +16,7 @@ filters:
 ```yaml
 extensions:
   cascade:
+    enabled: true
     depth: 1
     keep-hrule: false
     shift: 0
@@ -23,6 +24,7 @@ extensions:
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
+| `enabled` | boolean | `true` | Set to `false` to turn the filter off on a page. The page then keeps every `---` and no heading is repeated. |
 | `depth` | integer | unset | How many levels of the chain to repeat, counted from the slide level. Unset repeats the whole chain, and `0` repeats none of it. |
 | `keep-hrule` | boolean | `false` | Whether `---` survives in formats other than RevealJS. Only the literal `false` turns it off; any other value is read as `true`. |
 | `shift` | integer | `0` | The `shift-heading-level-by` applied to the document. May be negative. |
