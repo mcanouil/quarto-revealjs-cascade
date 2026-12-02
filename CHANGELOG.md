@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- feat: Add the `enabled` switch to turn the filter off on a page.
+
 ## 2.1.4 (2026-12-01)
 
 - fix: Report a wrongly typed `cascade-depth` on a heading once, instead of twice.
