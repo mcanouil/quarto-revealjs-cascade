@@ -1,0 +1,15 @@
+## Results
+
+### Experiment A
+
+Observations for experiment A.
+
+---
+
+More observations for experiment A.
+
+---
+
+### Experiment B
+
+A new chain under the same section.
