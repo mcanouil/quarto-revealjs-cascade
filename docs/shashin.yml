@@ -1,0 +1,42 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-revealjs-cascade"
+inputs:
+  - _samples
+  - ../_extensions/cascade
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: cascade-revealjs-with-1
+    source: _output/cascade.html
+    kind: revealjs
+    target: "#/0"
+    viewport: {width: 1280, height: 720}
+  - name: cascade-revealjs-with-2
+    source: _output/cascade.html
+    kind: revealjs
+    target: "#/1"
+    viewport: {width: 1280, height: 720}
+  - name: cascade-revealjs-with-3
+    source: _output/cascade.html
+    kind: revealjs
+    target: "#/2"
+    viewport: {width: 1280, height: 720}
+  - name: cascade-revealjs-without-1
+    source: _output/plain.html
+    kind: revealjs
+    target: "#/0"
+    viewport: {width: 1280, height: 720}
+  - name: cascade-revealjs-without-2
+    source: _output/plain.html
+    kind: revealjs
+    target: "#/1"
+    viewport: {width: 1280, height: 720}
+  - name: cascade-revealjs-without-3
+    source: _output/plain.html
+    kind: revealjs
+    target: "#/2"
+    viewport: {width: 1280, height: 720}

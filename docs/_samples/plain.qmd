@@ -1,0 +1,7 @@
+---
+format:
+  revealjs:
+    output-file: plain.html
+---
+
+{{< include _cascade-body.qmd >}}

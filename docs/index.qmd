@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -67,6 +68,39 @@ Rename the section later and every copy has to be found.
 
 `cascade` repeats them instead.
 Write `---` to start a new slide and the heading chain from the slide before it is carried across, so the source holds each heading once.
+
+## What it looks like
+
+Both decks are built from the same source, written once with the headings and two `---` rules.
+Each picture is one slide.
+
+### With cascade
+
+The heading chain is repeated on every slide.
+
+::: {layout-ncol=3}
+
+![Slide 1](assets/gallery/cascade-revealjs-with-1.png){group="with" fig-alt="A slide with the headings Results and Experiment A above the first observations." width="1280" height="720" loading="lazy"}
+
+![Slide 2](assets/gallery/cascade-revealjs-with-2.png){group="with" fig-alt="A second slide that repeats Results and Experiment A above more observations." width="1280" height="720" loading="lazy"}
+
+![Slide 3](assets/gallery/cascade-revealjs-with-3.png){group="with" fig-alt="A third slide with Results and a new chain, Experiment B, above its text." width="1280" height="720" loading="lazy"}
+
+:::
+
+### Without cascade
+
+The same source gives a slide with no heading, and a slide that has lost its parent heading.
+
+::: {layout-ncol=3}
+
+![Slide 1](assets/gallery/cascade-revealjs-without-1.png){group="without" fig-alt="A slide with the headings Results and Experiment A above the first observations." width="1280" height="720" loading="lazy"}
+
+![Slide 2](assets/gallery/cascade-revealjs-without-2.png){group="without" fig-alt="A second slide with the observations but no heading at all." width="1280" height="720" loading="lazy"}
+
+![Slide 3](assets/gallery/cascade-revealjs-without-3.png){group="without" fig-alt="A third slide with the heading Experiment B but no Results heading above it." width="1280" height="720" loading="lazy"}
+
+:::
 
 ## Quick start
 
