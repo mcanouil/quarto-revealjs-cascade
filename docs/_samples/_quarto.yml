@@ -1,0 +1,21 @@
+# The samples are a project of their own, so the documentation website does not
+# wrap them in its sidebar, footer and theme. ../_scripts/render-samples.sh
+# renders it, and ../_scripts/capture.sh captures the shots of ../shashin.yml.
+project:
+  type: default
+  output-dir: _output
+
+# A fixed date keeps the screenshots the same from one build to the next.
+date: 2026-12-01
+lang: en-GB
+author: "Mickaël CANOUIL"
+
+# A small, wide slide, so the headings fill the picture and stay legible in a
+# three-column gallery. The dark theme matches the dark documentation site, and
+# the menu button is left out because it is not part of the comparison.
+format:
+  revealjs:
+    theme: dark
+    width: 800
+    height: 360
+    menu: false
