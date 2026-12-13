@@ -14,29 +14,29 @@ shots:
     source: _output/cascade.html
     kind: revealjs
     target: "#/0"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 1280, height: 576}
   - name: cascade-revealjs-with-2
     source: _output/cascade.html
     kind: revealjs
     target: "#/1"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 1280, height: 576}
   - name: cascade-revealjs-with-3
     source: _output/cascade.html
     kind: revealjs
     target: "#/2"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 1280, height: 576}
   - name: cascade-revealjs-without-1
     source: _output/plain.html
     kind: revealjs
     target: "#/0"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 1280, height: 576}
   - name: cascade-revealjs-without-2
     source: _output/plain.html
     kind: revealjs
     target: "#/1"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 1280, height: 576}
   - name: cascade-revealjs-without-3
     source: _output/plain.html
     kind: revealjs
     target: "#/2"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 1280, height: 576}

@@ -9,3 +9,13 @@ project:
 date: 2026-12-01
 lang: en-GB
 author: "Mickaël CANOUIL"
+
+# A small, wide slide, so the headings fill the picture and stay legible in a
+# three-column gallery. The dark theme matches the dark documentation site, and
+# the menu button is left out because it is not part of the comparison.
+format:
+  revealjs:
+    theme: dark
+    width: 800
+    height: 360
+    menu: false
