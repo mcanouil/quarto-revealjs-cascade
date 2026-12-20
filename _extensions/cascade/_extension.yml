@@ -6,3 +6,5 @@ contributes:
   filters:
     - path: cascade.lua
       at: pre-ast
+    - path: continuation-number.lua
+      at: post-quarto

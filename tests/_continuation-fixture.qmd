@@ -1,0 +1,37 @@
+---
+title: "Continuation"
+format:
+  revealjs:
+    number-sections: true
+    toc: true
+filters:
+  - cascade
+---
+
+## First
+
+Intro.
+
+## Repeated Title
+
+First slide.
+
+---
+
+Second slide.
+
+---
+
+Third slide.
+
+### Child Title
+
+Child.
+
+---
+
+Child continued.
+
+## Last
+
+End.

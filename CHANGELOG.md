@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: Give the headings that a `---` slide repeats no section number of their own and keep them out of the table of contents, so a section is counted once. Each repeated heading shows the number of the section it continues.
+
 ## 2.2.0 (2026-12-02)
 
 - feat: Add the `enabled` switch to turn the filter off on a page.
