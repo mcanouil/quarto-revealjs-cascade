@@ -134,7 +134,7 @@ The filter reports four things, and none of them stops the render:
 
 The extension also checks what the document wrote against its own schema, before the filter reads an option.
 A key the schema does not declare in `extensions.cascade` is reported as a warning, and ignored.
-A value there of a type the schema does not accept is reported as an error, and the render still completes.
+A value there of a type the schema does not accept is also reported as a warning, and the render still completes.
 A `cascade-depth` the schema does not accept is reported as a warning, since the attribute only ever overrides the document setting and the filter falls back to it.
 
 One mistake can therefore produce two messages.
