@@ -386,7 +386,7 @@ The filter leaves the rule in place, and RevealJS starts a new slide at it with 
 ## What the extension reports
 
 Each of these is written to the render log, and none of them stops the render.
-The extension writes the `[cascade]` tag and the message, and Quarto writes the `(W)` or `(E)` in front of it.
+The extension writes the `[cascade]` tag and the message, and Quarto writes `(W)` in front of it.
 
 A chain that skips a heading level usually points at an accidental gap in the source:
 
@@ -418,7 +418,7 @@ extensions:
 
 ```text
 (W) [cascade] dept: is not a recognised key and was ignored.
-(E) [cascade] depth: must be of type "integer", got "string".
+(W) [cascade] depth: must be of type "integer", got "string".
 (W) [cascade] Ignoring "depth" option "lots": expected a whole number of zero or more. Repeating the whole chain.
 ```
 

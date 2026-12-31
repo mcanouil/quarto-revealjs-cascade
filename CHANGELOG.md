@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: A wrong option no longer stops a Quarto 2 build. Both versions now show a warning and write the page. (#61)
+
 ## 2.2.1 (2026-12-21)
 
 - fix: Give the headings that a `---` slide repeats no section number of their own and keep them out of the table of contents, so a section is counted once. Each repeated heading shows the number of the section it continues.
