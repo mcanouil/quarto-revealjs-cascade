@@ -1,0 +1,66 @@
+---
+title: "Repeat"
+format: revealjs
+filters:
+  - cascade
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section class="[^"]*">\s*<p>\s*No\s+heading\s+yet\.\s*</p>\s*</section>'
+          - '<section id="results"[^>]*>\s*<h2[^>]*>\s*Results\s*</h2>\s*<h3 id="experiment-a">\s*Experiment\s+A\s*</h3>\s*<p>\s*First\.\s*</p>\s*</section>\s*<section class="[^"]*kept unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Results\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Experiment\s+A\s*</h3>\s*<p>\s*Second\.\s*</p>\s*</section>'
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Results\s*</h2>\s*<h3 id="experiment-b">\s*Experiment\s+B\s*</h3>\s*<p>\s*Third\.\s*</p>\s*</section>\s*<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Results\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Experiment\s+B\s*</h3>\s*<p>\s*Fourth\.\s*</p>\s*</section>'
+          - '<section id="after-text"[^>]*>\s*<h2[^>]*>\s*After\s+text\s*</h2>\s*<p>\s*A\s+sentence\.\s*</p>\s*<h3 id="not-collected">\s*Not\s+collected\s*</h3>\s*<p>\s*Body\.\s*</p>\s*</section>\s*<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*After\s+text\s*</h2>\s*<p>\s*Last\.\s*</p>\s*</section>'
+          - '<section id="not-breaks"[^>]*>\s*<h2>Not breaks</h2>\s*<pre><code>---\s*</code></pre>\s*<table[\s\S]*</table>\s*<p>End\.</p>\s*</section>'
+---
+
+---
+
+No heading yet.
+
+# Part {#part}
+
+## Results {#results .kept}
+
+### Experiment A {#experiment-a}
+
+First.
+
+---
+
+Second.
+
+---
+
+### Experiment B {#experiment-b}
+
+Third.
+
+---
+
+Fourth.
+
+## After text {#after-text}
+
+A sentence.
+
+### Not collected {#not-collected}
+
+Body.
+
+---
+
+Last.
+
+## Not breaks {#not-breaks}
+
+```
+---
+```
+
+| A | B |
+|---|---|
+| 1 | 2 |
+
+End.

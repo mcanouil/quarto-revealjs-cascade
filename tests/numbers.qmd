@@ -1,0 +1,48 @@
+---
+title: "Numbers"
+format:
+  revealjs:
+    number-sections: true
+    toc: true
+filters:
+  - cascade
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section id="repeated-title"[^>]*>\s*<h2[^>]*>\s*<span class="header-section-number">(?:0\.)?2</span>\s+Repeated\s+title\s*</h2>\s*<p>\s*First\s+slide\.\s*</p>\s*</section>\s*<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*<span class="header-section-number">(?:0\.)?2</span>\s+Repeated\s+title\s*</h2>\s*<p>\s*Second\s+slide\.\s*</p>\s*</section>'
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*<span class="header-section-number">(?:0\.)?2</span>\s+Repeated\s+title\s*</h2>\s*<p>\s*Child\s+continued\.\s*</p>\s*</section>\s*<section id="last"[^>]*>\s*<h2[^>]*>\s*<span class="header-section-number">(?:0\.)?3</span>\s+Last\s*</h2>\s*<p>\s*End\.\s*</p>\s*</section>'
+          - '<a href="#/repeated-title"[^>]*><span class="header-section-number">(?:0\.)?2</span> Repeated title</a>[\s\S]*<a href="#/last"[^>]*><span class="header-section-number">(?:0\.)?3</span> Last</a>'
+        -
+          - '<h\d[^>]*cascade-continuation'
+          - 'Repeated title</a>[\s\S]*Repeated title</a>'
+---
+
+## First
+
+Intro.
+
+## Repeated title
+
+First slide.
+
+---
+
+Second slide.
+
+---
+
+Third slide.
+
+### Child title
+
+Child.
+
+---
+
+Child continued.
+
+## Last
+
+End.

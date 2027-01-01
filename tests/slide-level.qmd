@@ -1,0 +1,24 @@
+---
+title: "Slide level"
+format:
+  revealjs:
+    slide-level: 1
+filters:
+  - cascade
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section id="results"[^>]*>\s*<h1[^>]*>\s*Results\s*</h1>\s*<h2 id="experiment-a">\s*Experiment\s+A\s*</h2>\s*<p>\s*First\.\s*</p>\s*</section>\s*<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h1[^>]*>\s*Results\s*</h1>\s*<h2 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Experiment\s+A\s*</h2>\s*<p>\s*Second\.\s*</p>\s*</section>'
+---
+
+# Results {#results}
+
+## Experiment A
+
+First.
+
+---
+
+Second.
