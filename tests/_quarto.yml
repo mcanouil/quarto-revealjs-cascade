@@ -1,6 +1,2 @@
 project:
-  type: default
-  render:
-    - _enabled-fixture.qmd
-    - _disabled-fixture.qmd
-    - _continuation-fixture.qmd
+  type: extension-test

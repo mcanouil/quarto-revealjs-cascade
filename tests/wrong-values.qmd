@@ -1,0 +1,47 @@
+---
+title: "Wrong values"
+format: revealjs
+filters:
+  - cascade
+extensions:
+  cascade:
+    depth: -1
+    shift: 1.5
+    keep-hrule: maybe
+_quarto:
+  tests:
+    revealjs:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'keep-hrule: must be of type "boolean"'
+          count: 1
+        - level: WARN
+          regex: 'depth: must be at least 0'
+          count: 1
+        - level: WARN
+          regex: 'Ignoring "depth" option "-1"'
+          count: 1
+        - level: WARN
+          regex: 'shift: must be of type "integer"'
+          count: 1
+        - level: WARN
+          regex: 'Ignoring "shift" option "1\.5"'
+          count: 1
+        - level: WARN
+          regex: 'cascade-depth: must be of type "integer"'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Results\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Experiment\s*</h3>\s*<p>\s*Second\.\s*</p>\s*</section>'
+---
+
+## Results {#results cascade-depth="some"}
+
+### Experiment
+
+First.
+
+---
+
+Second.

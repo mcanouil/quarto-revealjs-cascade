@@ -1,0 +1,32 @@
+---
+title: "Shift"
+format:
+  revealjs:
+    shift-heading-level-by: -1
+filters:
+  - cascade
+extensions:
+  cascade:
+    shift: -1
+_quarto:
+  tests:
+    run:
+      extension-test:
+        q2: "The option shift-heading-level-by has no effect"
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section id="results"[^>]*>\s*<h1[^>]*>\s*Results\s*</h1>\s*</section>\s*<section id="experiment-a"[^>]*>\s*<h2[^>]*>\s*Experiment\s+A\s*</h2>\s*<p>\s*First\.\s*</p>\s*</section>\s*<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Experiment\s+A\s*</h2>\s*<p>\s*Second\.\s*</p>\s*</section>'
+---
+
+# Part one
+
+## Results {#results}
+
+### Experiment A {#experiment-a}
+
+First.
+
+---
+
+Second.

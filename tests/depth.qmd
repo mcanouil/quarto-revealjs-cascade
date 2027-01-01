@@ -1,0 +1,66 @@
+---
+title: "Depth"
+format: revealjs
+filters:
+  - cascade
+extensions:
+  cascade:
+    depth: 2
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Limited\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Two\s*</h3>\s*<p>\s*Second\.\s*</p>\s*</section>'
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*One\s+level\s*</h2>\s*<p>\s*Second\.\s*</p>\s*</section>'
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Set\s+below\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Two\s*</h3>\s*<h4 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Three\s*</h4>\s*<p>\s*Second\.\s*</p>\s*</section>'
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Under\s+the\s+part\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Two\s*</h3>\s*<p>\s*Second\.\s*</p>\s*</section>'
+        -
+          - 'cascade-depth'
+---
+
+## Limited {#limited}
+
+### Two
+
+#### Three
+
+First.
+
+---
+
+Second.
+
+## One level {#one-level cascade-depth="1"}
+
+### Two
+
+First.
+
+---
+
+Second.
+
+## Set below {#set-below}
+
+### Two {cascade-depth="3"}
+
+#### Three
+
+First.
+
+---
+
+Second.
+
+# Part {#part cascade-depth="1"}
+
+## Under the part {#under-part}
+
+### Two
+
+First.
+
+---
+
+Second.

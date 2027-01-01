@@ -1,0 +1,29 @@
+---
+title: "Depth of zero"
+format: revealjs
+filters:
+  - cascade
+extensions:
+  cascade:
+    depth: 0
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section id="results"[^>]*>\s*<h2[^>]*>\s*Results\s*</h2>\s*<h3 id="experiment">\s*Experiment\s*</h3>\s*<p>\s*First\.\s*</p>\s*<p>\s*Same\s+slide\.\s*</p>\s*</section>\s*<section class="[^"]*">\s*<p>\s*Without\s+a\s+heading\.\s*</p>\s*</section>'
+---
+
+## Results {#results}
+
+### Experiment
+
+First.
+
+---
+
+Same slide.
+
+---
+
+Without a heading.

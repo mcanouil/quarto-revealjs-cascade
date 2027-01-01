@@ -1,0 +1,27 @@
+---
+title: "Skipped level"
+format: revealjs
+filters:
+  - cascade
+_quarto:
+  tests:
+    revealjs:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'Heading chain skips from level 2 \("Results"\) to level 4 \("Deep detail"\)'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Results\s*</h2>\s*<h4 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Deep\s+detail\s*</h4>\s*<p>\s*Second\.\s*</p>\s*</section>'
+---
+
+## Results {#results}
+
+#### Deep detail
+
+First.
+
+---
+
+Second.

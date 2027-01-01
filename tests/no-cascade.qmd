@@ -1,0 +1,44 @@
+---
+title: "No cascade"
+format: revealjs
+filters:
+  - cascade
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section id="aside"[^>]*>\s*<h2[^>]*>\s*Aside\s*</h2>\s*<h3[^>]*id="left-out"[^>]*>\s*Left\s+out\s*</h3>\s*<h3 id="kept">\s*Kept\s*</h3>\s*<p>\s*First\.\s*</p>\s*</section>\s*<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Aside\s*</h2>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Kept\s*</h3>\s*<p>\s*Second\.\s*</p>\s*</section>'
+          - '<section id="slide-left-out"[^>]*>\s*<h2[^>]*>\s*Slide\s+left\s+out\s*</h2>\s*<h3 id="subsection">\s*Subsection\s*</h3>\s*<p>\s*First\.\s*</p>\s*<h3 (?:id="[^"]*-\d+" )?class="unnumbered unlisted">\s*Subsection\s*</h3>\s*<p>\s*Same\s+slide\.\s*</p>\s*</section>\s*<section id="alone"[^>]*>\s*<h2[^>]*>\s*Alone\s*</h2>\s*<p>\s*First\.\s*</p>\s*</section>'
+          - '<section id="alone"[^>]*>\s*<h2[^>]*>\s*Alone\s*</h2>\s*<p>\s*First\.\s*</p>\s*</section>\s*<section class="[^"]*">\s*<p>\s*Without\s+a\s+heading\.\s*</p>\s*</section>'
+---
+
+## Aside {#aside}
+
+### Left out {.no-cascade}
+
+### Kept
+
+First.
+
+---
+
+Second.
+
+## Slide left out {#slide-left-out .no-cascade}
+
+### Subsection
+
+First.
+
+---
+
+Same slide.
+
+## Alone {#alone .no-cascade}
+
+First.
+
+---
+
+Without a heading.

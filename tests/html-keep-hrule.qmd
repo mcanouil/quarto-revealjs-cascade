@@ -1,0 +1,33 @@
+---
+title: "HTML with rules"
+format: html
+filters:
+  - cascade
+extensions:
+  cascade:
+    keep-hrule: true
+_quarto:
+  tests:
+    html:
+      ensureFileRegexMatches:
+        -
+          - '<p>\s*First\.\s*</p>\s*<hr ?/?>\s*<p>\s*Second\.\s*</p>\s*<div class="box">\s*<p>\s*In\s+a\s+div\.\s*</p>\s*<hr ?/?>\s*<p>\s*Still\s+in\s+a\s+div\.\s*</p>\s*</div>'
+        -
+          - 'unlisted'
+---
+
+## Results {#results}
+
+First.
+
+---
+
+Second.
+
+::: {.box}
+In a div.
+
+---
+
+Still in a div.
+:::

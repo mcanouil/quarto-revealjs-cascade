@@ -1,0 +1,33 @@
+---
+title: "Enabled off"
+format: revealjs
+filters:
+  - cascade
+extensions:
+  cascade:
+    enabled: false
+_quarto:
+  tests:
+    revealjs:
+      ensureFileRegexMatches:
+        -
+          - '<section id="results"[^>]*>\s*<h2[^>]*>\s*Results\s*</h2>\s*<p>\s*First\.\s*</p>\s*</section>\s*<section class="[^"]*">\s*<p>\s*Second\.\s*</p>\s*<div class="box">\s*<p>\s*In\s+a\s+div\.\s*</p>\s*<hr ?/?>\s*<p>\s*Still\s+in\s+a\s+div\.\s*</p>\s*</div>\s*</section>'
+        -
+          - 'unlisted'
+---
+
+## Results {#results}
+
+First.
+
+---
+
+Second.
+
+::: {.box}
+In a div.
+
+---
+
+Still in a div.
+:::

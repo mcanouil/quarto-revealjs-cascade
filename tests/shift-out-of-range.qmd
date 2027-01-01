@@ -1,0 +1,28 @@
+---
+title: "Shift out of range"
+format: revealjs
+filters:
+  - cascade
+extensions:
+  cascade:
+    shift: 2
+_quarto:
+  tests:
+    revealjs:
+      noErrors: true
+      printsMessage:
+        - level: WARN
+          regex: 'Ignoring "shift" option 2: it puts the slide level at 0'
+          count: 1
+      ensureFileRegexMatches:
+        -
+          - '<section (?:id="[^"]*-\d+" )?class="[^"]*unnumbered unlisted[^"]*">\s*<h2[^>]*>\s*Results\s*</h2>\s*<p>\s*Second\.\s*</p>\s*</section>'
+---
+
+## Results {#results}
+
+First.
+
+---
+
+Second.
